@@ -8,4 +8,5 @@ Though I have some experience with Software Development, this project would requ
    - OpenCV
    - Slit-Scan
 - AI Image Quality Assessment
+
 There are the Hardware elements (the lights, camera, sensors) that would come with a physical prototype, but for the foundation, I plan to use my phone and make a functional software application first.
