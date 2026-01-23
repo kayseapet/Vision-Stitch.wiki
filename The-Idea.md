@@ -2,7 +2,7 @@ I was cleaning out my car this evening when I realized just how many receipts an
 
 That’s when I thought of a device that could be the size of a portable label maker, but it instead scans reciepts/documents. Here are the starting concepts I’ve decided on:
 - handheld scanner meant to scan a printed document from top to bottom.
-- since the device would be small, for documents that’s wider, the scanner can be used in a “panoramic” mode where the user scans the document multiple times from left to right and the final result is a singular image.
-- the final image is processed to be have the filtering of a printer scanned document 
+- since the device would be small, for wider documents, the scanner can be used in a “panoramic” mode where the user scans the document multiple times from left to right, and the final result is a singular image.
+- the final image is processed to be have the filtering of a printer-scanned document 
 
-because this scanner is meant to be used almost anywhere, I believe it should provide its own adequate lighting to scan the document, and to keep the user from moving the scanner too fast, it should have a feedback light that goes red when the image isn't being scanned clearly (too blurry).
+Because this scanner is meant to be used almost anywhere, I believe it should provide its own adequate lighting to scan the document, and to keep the user from moving the scanner too fast, it should have a feedback light that goes red when the image isn't being scanned clearly (too blurry).
